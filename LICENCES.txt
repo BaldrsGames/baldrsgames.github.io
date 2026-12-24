@@ -1,0 +1,4 @@
+Badge and icon: Baldr's Games logo (font Yellowtail, Google Fonts, Apache 2.0; see Logo's\LICENCE.txt)
+Heading font: BC Cut Display, own work
+Background grain and page: made for this site
+Game pictures: BaldrCity Rush 0.3.0
