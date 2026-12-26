@@ -3,3 +3,5 @@ Heading font: BC Cut Display, own work
 Background grain and page: made for this site
 Game pictures: BaldrCity Rush 0.3.0
 BaldrCity pictures (city-1 to city-3): own renders of the game's own cars and places, no outside material
+Knights of Baldr film and music: made with the game itself, own work
+Knights of Baldr lettering: Grenze Gotisch and Grenze (Omnibus-Type, SIL Open Font License 1.1)

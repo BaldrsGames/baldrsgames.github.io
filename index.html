@@ -33,7 +33,21 @@
 <div class="views"><img src="images/city-1.webp" width="1600" height="900" alt="A blue sports car leading a red one down the main straight at the raceway in BaldrCity"><img src="images/city-2.webp" width="1000" height="563" alt="A silver sports car on a wet Midtown street in heavy rain"><img src="images/city-3.webp" width="1000" height="563" alt="Two cars on a dirt road under a tall stone viaduct in the countryside"></div>
 <p class="note">Artwork made with the game's own cars and places. The game is still being built, so things may change.</p>
 </section>
+<section class="city knights">
+<h2>Knights of Baldr</h2>
+<p class="soon">Sneak peek</p>
+<p>The dead do not rest here.</p>
+<a class="scene" href="knights-of-baldr/"><video id="scene" src="knights-of-baldr/wide.mp4" poster="knights-of-baldr/wide.jpg" width="1920" height="1080" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span>Watch full screen with music</span></a>
+</section>
 </main>
 <footer class="wrap"><span>&copy; 2026 Baldr's Games</span><a href="mailto:LeeasBaldr@gmail.com">LeeasBaldr@gmail.com</a><a href="privacy.html">Privacy policy</a></footer>
+<script>
+{
+const scene=document.getElementById('scene');
+// The film plays only while it can be seen, and not at all for people who ask for less movement.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  new IntersectionObserver(([seen])=>seen.isIntersecting?scene.play().catch(()=>{}):scene.pause(),{threshold:.25}).observe(scene);
+}
+</script>
 </body>
 </html>
