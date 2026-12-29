@@ -6,4 +6,4 @@ BaldrCity pictures (city-1 to city-3): own renders of the game's own cars and pl
 Knights of Baldr film and music: made with the game itself, own work
 Knights of Baldr lettering: Grenze Gotisch and Grenze (Omnibus-Type, SIL Open Font License 1.1)
 BaldrCity picture city-5: own render of the game's own cars and places, no outside material
-Update pictures (news-*) and BaldrCity film (city-film): crops of our own artwork, screenshots and BaldrCity footage of 2026-12-28, sound removed
+Update pictures (news-*) and BaldrCity film (city-film): crops of our own artwork, screenshots and BaldrCity footage of 2026-12-28 and 2026-12-29, sound removed
